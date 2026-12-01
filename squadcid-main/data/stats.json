@@ -1,0 +1,12 @@
+{
+  "members": 0,
+  "committees": 0,
+  "complaints": 0,
+  "lives": 0,
+  "campaigns": {
+    "poor-girl-marriage":  { "goal": 500000,  "raised": 0, "donors": 0 },
+    "educate-girl-child":  { "goal": 300000,  "raised": 0, "donors": 0 },
+    "public-assistance":   { "goal": 1000000, "raised": 0, "donors": 0 },
+    "little-meera":        { "goal": 500000,  "raised": 0, "donors": 0 }
+  }
+}
